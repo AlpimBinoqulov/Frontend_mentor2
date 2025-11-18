@@ -1,0 +1,59 @@
+body{
+   background-color: rgb(255, 217, 110);
+}
+.contener{
+    margin: 0;
+}
+.box{
+    
+    border-right: black 0.8rem solid;
+    border-bottom: black 0.8rem solid;
+    background-color: white;
+    width: 350px;
+    height: 480px;
+    margin: auto;
+    border-radius: 5%;
+    margin-top: 13rem;
+}
+.img{
+    text-align: center;
+    margin: 1rem;
+    border-radius: 5%;
+    width: 90%;
+    height: auto;
+
+}
+.btn{
+    border: none;
+    margin-left: 1rem;
+    width: 5rem;
+    height: 1.5rem;
+    background-color: rgb(255, 217, 110);
+    border-radius: 10%;
+}
+.data{
+    margin-left: 1rem;
+    font-size: 0.8rem;
+    font-family: 'Arial', sans-serif;
+}
+.title{
+    margin-left: 1rem;
+    font-family: 'Arial', sans-serif;
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+}
+.txt{
+    margin-left: 1rem;
+    margin-right: 1rem;
+   
+    color: gray;
+}
+.avatar{
+    display: inline;
+    margin-top: 0.6rem;
+    margin-left: 1rem;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    margin-right: auto;
+}
