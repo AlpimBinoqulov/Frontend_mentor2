@@ -1,19 +1,21 @@
 body{
    background-color: rgb(255, 217, 110);
+   display: flex;
+    justify-content: center;
 }
 .contener{
     margin: 0;
 }
 .box{
-    
+    border: black 0.1rem solid;
     border-right: black 0.8rem solid;
     border-bottom: black 0.8rem solid;
     background-color: white;
-    width: 350px;
-    height: 480px;
+    width: 25rem;
+    height: 30rem;
     margin: auto;
     border-radius: 5%;
-    margin-top: 13rem;
+    margin-top: 13.5rem;
 }
 .img{
     text-align: center;
