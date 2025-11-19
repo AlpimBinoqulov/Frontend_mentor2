@@ -13,7 +13,7 @@ body{
     background-color: white;
     width: 23rem;
     height: 32rem;
-    margin: auto;
+    
     border-radius: 5%;
     margin-top: 13.5rem;
 }
@@ -49,14 +49,29 @@ body{
     cursor: pointer;
 }
 .txt{
+    display: inline-block;
     margin-left: 1rem;
-    margin-right: 1rem;
     font-size: large;
     color: gray;
 }
-.avatar{
+.logo{
+    margin-top: 0;
+    
     display: flex;
-    margin-top: 0.6rem;
+    align-items: center;
+    
+}
+.Greg{
+    
+    display: inline-block;
+    margin-left: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+}
+.avatar{
+    display: inline-block;
+    margin-top: 0;
     margin-left: 1rem;
     width: 2rem;
     height: 2rem;
